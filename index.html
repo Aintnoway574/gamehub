@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub – Play All Games</title>
+    <style>
+        body {
+            background: #1a1a1a;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+        header {
+            background: #222;
+            padding: 20px;
+            font-size: 32px;
+            font-weight: bold;
+        }
+        .games {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+        .game-card {
+            width: 250px;
+            padding: 20px;
+            background: #2a2a2a;
+            border-radius: 12px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .game-card:hover {
+            background: #444;
+        }
+        .game-card h3 {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>🎮 GameHub – Play Everything</header>
+<h2>Select a Game</h2>
+
+<div class="games">
+
+    <div class="game-card" onclick="window.open('https://orteil.dashnet.org/cookieclicker/', '_blank')">
+        🍪 <h3>Cookie Clicker</h3>
+        <p>Play the official Cookie Clicker game.</p>
+    </div>
+
+    <div class="game-card" onclick="window.open('https://slither.io', '_blank')">
+        🐍 <h3>Slither.io</h3>
+        <p>Grow your snake and dominate the arena!</p>
+    </div>
+
+    <div class="game-card" onclick="window.open('https://agar.io', '_blank')">
+        ⚪ <h3>Agar.io</h3>
+        <p>Eat cells and become the biggest!</p>
+    </div>
+
+    <div class="game-card" onclick="window.open('https://1v1.lol', '_blank')">
+        🔫 <h3>1v1.lol</h3>
+        <p>Build and battle in fast matches.</p>
+    </div>
+
+    <div class="game-card" onclick="window.open('https://tetr.io', '_blank')">
+        🧱 <h3>Tetris (TETR.IO)</h3>
+        <p>Modern multiplayer Tetris.</p>
+    </div>
+
+    <div class="game-card" onclick="window.open('https://flappybird.io', '_blank')">
+        🐤 <h3>Flappy Bird</h3>
+        <p>A fun online Flappy Bird clone.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
